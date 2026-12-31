@@ -6,10 +6,11 @@ Software engineer working on developer tools, browser automation, AI evaluation 
 
 ## Open source contributions
 
-- **Mastra**: Three merged fixes covering agent workflow reliability, event handling and authentication.
+- **Mastra**: Three merged fixes and a documentation contribution covering workflow reliability, event handling, authentication and deployment.
   - [#20233](https://github.com/mastra-ai/mastra/pull/20233): Fixed a race in concurrent SSO logins by tying PKCE verifiers to the matching OAuth state. Added regression tests.
-  - [#20685](https://github.com/mastra-ai/mastra/pull/20685): Fixed local-only events incorrectly going through CachingPubSub.
+  - [#20685](https://github.com/mastra-ai/mastra/pull/20685): Added a tested cache bypass for events explicitly marked local-only.
   - [#19639](https://github.com/mastra-ai/mastra/pull/19639): Handled failures during background workflow restart.
+  - [#19579](https://github.com/mastra-ai/mastra/pull/19579): Documented build-time entry configuration for deployment and monorepos.
 - [Apify Crawlee #3866](https://github.com/apify/crawlee/pull/3866): Fixed duplicate session and statistics writes during crawler shutdown. 70 tests and 8 CI checks passed. **Merged**.
 - [assistant-ui #5020](https://github.com/assistant-ui/assistant-ui/pull/5020): Isolated hosted artifact previews with an iframe sandbox while keeping generated scripts functional. **Merged**.
 
