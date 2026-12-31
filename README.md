@@ -1,27 +1,30 @@
-# 💫 About Me:
-🕸️ Web Developer with Next.JS as primary workflow framework.<br>🔭 Building various apps under ✨Vyncel to serve community.<br>⌚ About to launch my latest open source project.<br>🧑‍🎓 Eager to learn new skills and technologies
+# Hi, I'm Akhil Trivedi
 
+Software engineer working on developer tools, browser automation, AI evaluation and distributed systems. I build software that handles real workflows and make it easier to understand when something goes wrong.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/akhiltrivedix) 
+[Portfolio](https://akhilstack.com) · [LinkedIn](https://www.linkedin.com/in/AkhilTrivediX/)
 
-# 💻 Tech Stack:
-![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat&logo=Firebase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat&logo=adobe&logoColor=white)
+## Open source contributions
 
-<img src="https://raw.githubusercontent.com/akhiltrivedix/akhiltrivedix/output/snake.svg" alt="Snake animation" />
+- **Mastra**: Three merged fixes covering agent workflow reliability, event handling and authentication.
+  - [#20233](https://github.com/mastra-ai/mastra/pull/20233): Fixed a race in concurrent SSO logins by tying PKCE verifiers to the matching OAuth state. Added regression tests.
+  - [#20685](https://github.com/mastra-ai/mastra/pull/20685): Fixed local-only events incorrectly going through CachingPubSub.
+  - [#19639](https://github.com/mastra-ai/mastra/pull/19639): Handled failures during background workflow restart.
+- [Apify Crawlee #3866](https://github.com/apify/crawlee/pull/3866): Fixed duplicate session and statistics writes during crawler shutdown. 70 tests and 8 CI checks passed. **Merged**.
+- [assistant-ui #5020](https://github.com/assistant-ui/assistant-ui/pull/5020): Isolated hosted artifact previews with an iframe sandbox while keeping generated scripts functional. **Merged**.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=akhiltrivedix&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=akhiltrivedix&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=akhiltrivedix&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Selected work
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=akhiltrivedix&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+| Project | What I built |
+| --- | --- |
+| [RunLens](https://github.com/AkhilTrivediX/runlens) | A TypeScript SDK, CLI and local dashboard for debugging Playwright and Puppeteer workflows. It captures retries, screenshots, DOM snapshots and failed requests in a SQLite trace. |
+| [ToolTruth](https://github.com/AkhilTrivediX/ToolTruth) | An experiment in verifying MCP tool behaviour using sandbox tests and independent state observations. In [one refund case](https://github.com/AkhilTrivediX/ToolTruth#example-dev-001), a tested contract helped an agent reach the correct state where the original run failed. The repo includes the evaluation results and limitations. |
+| [FieldMark](https://github.com/AkhilTrivediX/FieldMark) | A React and TypeScript document review tool with browser OCR, evidence linked to source fields, invoice validation and JSON/CSV export. |
 
-### ✍️ Dev Quotes
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Engineering experience
 
----
-[![](https://visitcount.itsvg.in/api?id=akhiltrivedix&icon=3&color=4)](https://visitcount.itsvg.in)
+Around six years of software engineering across full stack development, automation, distributed data processing and AI evaluation.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+My main tools are TypeScript, JavaScript, Node.js, React, Next.js, Playwright and Puppeteer. I also work with APIs, databases, testing and cloud infrastructure.
+
+I enjoy turning unclear problems into working systems and investigating the failures that only show up once those systems are running.
